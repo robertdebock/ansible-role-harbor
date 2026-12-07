@@ -67,13 +67,6 @@ harbor_admin_password: "Harbor12345"
 # Use either harbor_hostname or harbor_external_url
 harbor_external_url: ""
 
-# HTTPS configuration
-# To enable HTTPS, set the following variables.
-# harbor_https:
-#   port: 443
-#   certificate: "/path/to/your/certificate.crt"
-#   private_key: "/path/to/your/private.key"
-
 # JobService configuration
 harbor_jobservice_max_job_workers: 10
 harbor_jobservice_job_loggers:
@@ -84,6 +77,12 @@ harbor_jobservice_logger_sweeper_duration: 1
 # Notification configuration
 harbor_notification_webhook_job_max_retry: 10
 harbor_notification_webhook_job_http_client_timeout: 3
+
+# HTTPS configuration
+harbor_https:
+  port: 443
+  certificate: ""
+  private_key: ""
 ```
 
 ## [Requirements](#requirements)
