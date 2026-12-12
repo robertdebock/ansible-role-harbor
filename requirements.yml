@@ -10,3 +10,4 @@ roles:
   - name: robertdebock.selinux
 collections:
   - name: community.general
+  - name: ansible.posix
